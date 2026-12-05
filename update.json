@@ -1,8 +1,8 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "url": "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/latest/download/ProfitCalc-win64.zip",
-  "sha256": "404e0c53564665ad8378b654a852b68013f4721ef1933a6e1aa1b0ba745e5b03",
-  "notes": "· 新增长度单位「码（yd）」，单位顺序为 mm → cm → in → ft → yd → m\n· 单位框悬停显示完整数值，气泡跟随深浅主题\n· Tab 顺序同步补上「码」，可一路键切到 kg\n· 修复夜间模式下 FBA 数字发黑看不清\n· KuroCat 同步更新",
-  "publishedAt": "2026-12-03T18:00:00+08:00",
-  "sizeMb": 57.1
+  "sha256": "ccbb1a58ec228e9929b97804afe969e219f911b470a31a5390b9534722f92cc5",
+  "notes": "· 优化冷启动时间\n· 新增「显示位置」\n· 授权校验逻辑优化\n· KuroCat 单独设置开关\n· 解决了一些已知问题",
+  "publishedAt": "2026-12-05T20:00:00+08:00",
+  "sizeMb": 56.8
 }
