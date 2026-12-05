@@ -91,6 +91,13 @@
       "deviceHash": "a1b48ae6be4288045259a6ad5e9ca0c6f0e2a8c63e6e07b96b26449e55394ecb",
       "expires": "2027-12-01",
       "disabled": false
+    },
+    {
+      "keyHash": "eba7b9bed897104f32db91f526eaf4d6e694ea53a41f193bb17bbce66cf8c0d5",
+      "userTag": "U013",
+      "deviceHash": "ff4647ee576058a94b198e20691e57cbdeddaed5c180c4b50f001b401cf5eca9",
+      "expires": "2027-12-05",
+      "disabled": false
     }
   ]
 }
