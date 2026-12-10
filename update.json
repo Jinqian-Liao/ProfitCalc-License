@@ -1,8 +1,8 @@
 {
     "version":  "1.4",
     "url":  "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/latest/download/ProfitCalc-win64.zip",
-    "sha256":  "dedbe6f32811c2c4a80fd0d9dc8ac527bad653bd735088de553837d2d8cb9d9b",
+    "sha256":  "40dc0854936dc1bdf67aa166658f06f412c5d8420bbb43931e472c36e3bdd358",
     "notes":  "· 新增「对比」功能——售价一行加了 VS 按钮，点开一个贴着主窗口左侧的独立 Compare 窗口，两套方案并排比。\n· 计算逻辑统一——佣金、头程、FBA、利润的算法抽成共用的 CalcEngine，主面板和 Compare 用同一份，口径一致。\n· 结果校验配色——佣金、头程、FBA 与主面板相比，涨幅标红、跌幅标绿、相等不描边；利润和利润率也同样标红或标绿。\n· and 修复了一些已知bug",
-    "publishedAt":  "2026-12-10T17:09:11+08:00",
+    "publishedAt":  "2026-12-10T17:35:03+08:00",
     "sizeMb":  57.1
 }
