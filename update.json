@@ -1,8 +1,8 @@
 {
-    "version":  "1.4",
-    "url":  "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/latest/download/ProfitCalc-win64.zip",
-    "sha256":  "d20fdf029a9a0508488c184de70e76d2fde9b4450825173fa35e40f797a4c502",
-    "notes":  "· 新增「对比」功能——售价一行加了 VS 按钮，点开一个贴着主窗口左侧的独立 Compare 窗口，两套方案并排比。\n· 计算逻辑统一——佣金、头程、FBA、利润的算法抽成共用的 CalcEngine，主面板和 Compare 用同一份，口径一致。\n· 结果校验配色——佣金、头程、FBA 与主面板相比，涨幅标红、跌幅标绿、相等不描边；利润和利润率也同样标红或标绿。\n· and 修复了一些已知bug",
-    "publishedAt":  "2026-12-10T17:59:15+08:00",
-    "sizeMb":  57.1
+    "version": "2.1",
+    "url": "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/download/v2.1/ProfitCalc-win64.zip",
+    "sha256": "9bfbfe682efe47f5ef41dda4b5194ae6b9eb4967a715d60d7211d6d2747b02d4",
+    "notes": "1. PCS反推：输入售价、成本、重量和目标利润率，自动得出包装方案、可装件数、利润及利润率，并可回填主窗口。\n2. 辅料管理：可增删改本机辅料清单，按材质筛选、恢复默认；保存后 PCS 反推规格立即刷新。\n3. VS 独立：打开时复制主方案，之后独立编辑；可重新复制或交换；F5 只重置当前窗口。\n4. PCS 信息更全：显示容量、最多可达标件数、推荐方案、同件数利润对比，以及小标和大标的尺寸与重量上限。\n5. 重量提示与配重：悬停重量可看界限和减重；配重只影响头程，优先压缩最短边。\n6. 数据隔离：v2.1 数据存 %LOCALAPPDATA%\\ProfitCalc2，可与 v1.4 并存，授权只读沿用。\n7. 费用表同步：新费率表经签名校验后更新，并刷新各窗口；未同步时使用内置表。\n8. 桌宠 KuroCat：使用 v5.2.7 定制版，点击唤醒计算器，不单独创建托盘和自动更新。\n9. 关闭方式：普通关闭隐藏；Shift+关闭或 Alt+F4 彻底退出。",
+    "publishedAt": "2026-12-23T15:34:02+08:00",
+    "sizeMb": 64
 }
