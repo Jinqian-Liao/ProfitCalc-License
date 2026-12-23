@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T10:53:18+08:00",
+  "updatedAt": "2026-12-23T17:07:22+08:00",
   "notices": [
     {
       "id": "20261123172410238",
@@ -13,8 +13,8 @@
     },
     {
       "id": "20261205092924102",
-      "title": "Url",
-      "body": "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/tag",
+      "title": "Url（最新版本号：v2.1）",
+      "body": "https://github.com/Jinqian-Liao/ProfitCalc-License/releases/tag/版本号",
       "level": "info",
       "publishedAt": "2026-12-05T09:29:24+08:00",
       "expiresAt": "",
