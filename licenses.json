@@ -39,9 +39,9 @@
     {
       "keyHash": "916b4f49eaa45b7cafb5c366dbca7d9efa11052c68d86bd05859c34714c7d228",
       "userTag": "U005",
-      "deviceHash": "63f4cb9855d02b4362d0783fa0fbeec54c9638a2255b3a76b94754a9bff6a1f4",
+      "deviceHash": "",
       "expires": "",
-      "disabled": true
+      "disabled": false
     },
     {
       "keyHash": "6a5b9623509cd116ad1eb48b2126eaddc24220c1dc2fc65dc94bd09e2d7611c1",
